@@ -1,6 +1,6 @@
-![GIF](./Loop%20Color%20GIF%20by%20IndieRocktopus.gif)
-
-## Hi there 👋
+<!-- ![GIF](./Loop%20Color%20GIF%20by%20IndieRocktopus.gif) -->
+## Hi there 👋 i am Valerius, AI Engineer 
+![cube](cube-github.gif)
 
 <!--
 **valerius-25/valerius-25** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
