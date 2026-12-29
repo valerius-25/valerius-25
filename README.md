@@ -14,8 +14,8 @@
 
 <table>
   <tr>
-    <td><a href="https://github.com/valerius-25/Universal-AI-Engine"><img src="Universal AI Engine.svg" width="100%"></a></td>
-    <td><a href="https://github.com/valerius-25/Job-Hanter"><img src="Job Hunter.svg" width="100%"></a></td>
+    <td width="50%"><a href="https://github.com/valerius-25/Universal-AI-Engine"><img src="universal-ai-engine.svg" alt="Universal AI Engine" width="100%"></a></td>
+    <td width="50%"><a href="https://github.com/valerius-25/Job-Hanter"><img src="job-hunter.svg" alt="Job Hunter" width="100%"></a></td>
   </tr>
 </table>
 
