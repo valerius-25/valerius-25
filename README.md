@@ -11,7 +11,7 @@
 [![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.com/product/claude-code)
 [![Antigravity IDE](https://img.shields.io/badge/Antigravity_IDE-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)](https://antigravity.google)
 [![Antigravity CLI](https://img.shields.io/badge/Antigravity_CLI-333333?style=for-the-badge&logo=googlegemini&logoColor=white)](https://antigravity.google/product/antigravity-cli)
-
+## My best projects (status: in development)
 <table>
   <tr>
     <td><a href="https://github.com/valerius-25/Universal-AI-Engine"><img src="universal-ai-engine.svg" alt="Universal AI Engine" width="420"></a></td>
