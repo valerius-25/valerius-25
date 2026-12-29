@@ -12,6 +12,13 @@
 [![Antigravity IDE](https://img.shields.io/badge/Antigravity_IDE-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)](https://antigravity.google)
 [![Antigravity CLI](https://img.shields.io/badge/Antigravity_CLI-333333?style=for-the-badge&logo=googlegemini&logoColor=white)](https://antigravity.google/product/antigravity-cli)
 
+<table>
+  <tr>
+    <td><a href="https://github.com/valerius-25/Universal-AI-Engine"><img src="Universal AI Engine.svg" width="100%"></a></td>
+    <td><a href="https://github.com/valerius-25/Job-Hanter"><img src="Job Hunter.svg" width="100%"></a></td>
+  </tr>
+</table>
+
 ![snake](https://raw.githubusercontent.com/valerius-25/valerius-25/output/snake-dark.svg)
 <!--
 **valerius-25/valerius-25** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
