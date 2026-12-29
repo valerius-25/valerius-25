@@ -1,3 +1,5 @@
+![GIF](./loop-color-by-indierocktopus.gif)
+
 ## Hi there 👋
 
 <!--
