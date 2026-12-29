@@ -7,7 +7,7 @@
 ## Tech stack
 ![skills](https://skillicons.dev/icons?i=py,django,react,git,linux,docker,kubernetes,obsidian)
 
-## My favorite tools AI tools
+## My favorite AI tools
 [![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.com/product/claude-code)
 [![Antigravity IDE](https://img.shields.io/badge/Antigravity_IDE-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)](https://antigravity.google)
 [![Antigravity CLI](https://img.shields.io/badge/Antigravity_CLI-333333?style=for-the-badge&logo=googlegemini&logoColor=white)](https://antigravity.google/product/antigravity-cli)
