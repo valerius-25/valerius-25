@@ -1,4 +1,4 @@
-![GIF](./loop-color-by-indierocktopus.gif)
+![GIF](./Loop%20Color%20GIF%20by%20IndieRocktopus.gif)
 
 ## Hi there 👋
 
