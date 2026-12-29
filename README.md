@@ -5,12 +5,12 @@
 </p>
 
 ## Tech stack
-![skills](https://skillicons.dev/icons?i=py,django,react,git,linux,python,docker,kubernetes,obsidian)
+![skills](https://skillicons.dev/icons?i=py,django,react,git,linux,docker,kubernetes,obsidian)
 
 ## My favorite tools AI tools
-![Antigravity](https://img.shields.io/badge/Antigravity-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
-![Claude code](https://img.shields.io/badge/Claude_code-D97757?style=for-the-badge&logo=claude&logoColor=white)
-![Cline](https://img.shields.io/badge/Cline-333333?style=for-the-badge)
+[![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.com/product/claude-code)
+[![Antigravity IDE](https://img.shields.io/badge/Antigravity_IDE-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)](https://antigravity.google)
+[![Antigravity CLI](https://img.shields.io/badge/Antigravity_CLI-333333?style=for-the-badge&logo=googlegemini&logoColor=white)](https://antigravity.google/product/antigravity-cli)
 
 ![snake](https://raw.githubusercontent.com/valerius-25/valerius-25/output/snake-dark.svg)
 <!--
